@@ -241,7 +241,7 @@ window.initQuiz=function(){
   if(s){st='Respondido · '+s.pct+'%';cls='done'}
   else if(on){st='40 perguntas';cls='open'}
   else if(cl){st='Encerrado';cls='off'}
-  else{st='Libera em '+QUIZ_ENABLED_DATES[sp].split('-').reverse().slice(0,2).join('/');cls='off'}
+  else{st='Libera em '+[].concat(QUIZ_ENABLED_DATES[sp])[0].split('-').reverse().slice(0,2).join('/');cls='off'}
   return '<button type="button" class="qz-sp '+cls+'" onclick="initQuizSport(\''+sp+'\')"><span class="qz-spi">'+IC[sp]+'</span><b>'+SN[sp]+'</b><small>'+st+'</small>'+(cls==='off'?'<span class="qz-lk">'+ILOCK+'</span>':'')+(cls==='done'?'<span class="qz-lk ok">'+IOK+'</span>':'')+'</button>'}
  view('<div class="qz-intro"><i class="qz-pix"></i><b>Teste o que você sabe</b><span>de vôlei e basquete. Você tem <em>uma única tentativa</em> por esporte.</span></div>'
  +'<div class="qz-sec"><h4>Escolha o esporte</h4><div class="qz-sports">'+card('volei')+card('basquete')+'</div></div>'
@@ -259,7 +259,7 @@ window.initQuizSport=function(sport){
   animRing();return}
  if(!isQuizSportEnabled(sport)){
   if(isQuizSportClosed(sport))return aviso(sport,'Quiz encerrado','O quiz de '+SN[sport]+' já foi encerrado. Veja o resultado final no ranking.');
-  return aviso(sport,'Ainda não liberado','O quiz de '+SN[sport]+' libera em <b>'+QUIZ_ENABLED_DATES[sport].split('-').reverse().join('/')+'</b>.');
+  return aviso(sport,'Ainda não liberado','O quiz de '+SN[sport]+' libera em <b>'+[].concat(QUIZ_ENABLED_DATES[sport])[0].split('-').reverse().join('/')+'</b>.');
  }
  qIdx=0;qAcertos=0;qErros=0;qNome='';qFone='';qStartTime=null;streak=0;
  var pn='',pf='';try{var l=JSON.parse(localStorage.getItem('sc_quiz_id')||'{}');pn=l.n||'';pf=l.f||''}catch(e){}
