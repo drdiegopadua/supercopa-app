@@ -610,3 +610,26 @@ body.tbj #tablePage{min-height:0!important;padding-bottom:10px!important}
 /* barra de baixo colada na borda da tela */
 #nbar{left:0!important;right:0!important;bottom:0!important;border-radius:0!important;height:calc(66px + env(safe-area-inset-bottom,0px))!important;padding:0 6px env(safe-area-inset-bottom,0px)!important;box-sizing:border-box!important;border:0!important;border-top:1px solid rgba(11,42,143,.12)!important;background:rgba(255,255,255,.94)!important;box-shadow:0 -8px 24px rgba(11,42,143,.14)!important}
 #nbar .ind{top:8px!important;bottom:calc(8px + env(safe-area-inset-bottom,0px))!important;border-radius:16px!important}
+
+/* Fotos oficiais · Jacaré Fotografia (Banlek) */
+.njac{display:flex;align-items:center;gap:12px;width:100%;margin-top:10px;padding:12px 14px;border:0;border-radius:22px;background:linear-gradient(120deg,#0b1f5c,#1b52e0);color:#fff;text-align:left;cursor:pointer;box-shadow:0 8px 22px rgba(27,82,224,.25);animation:nUp .6s both}
+.njac img{width:54px;height:54px;flex-shrink:0;border-radius:14px;background:#fff;object-fit:contain;padding:4px}
+.njac span{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.njac small{font:700 10px var(--body);letter-spacing:1.6px;text-transform:uppercase;color:#f4c542}
+.njac b{font:800 21px/1.05 var(--display,'Barlow Condensed');text-transform:uppercase}
+.njac i{font:500 12px var(--body);font-style:normal;opacity:.85}
+.njac em{font:700 30px/1 var(--body);font-style:normal;opacity:.7}
+.jsh{padding:4px 2px 10px;color:#0d1b3d}
+.jsh>img{width:74px;height:74px;border-radius:18px;border:1px solid #e3eaf8;object-fit:contain;padding:6px;display:block;margin:0 auto 10px}
+.jsh h3{text-align:center;font:800 26px/1 'Barlow Condensed',sans-serif;text-transform:uppercase;color:#0b1f5c}
+.jsh>p{text-align:center;font-size:14px;color:#5d6b8a;margin:8px 0 14px;line-height:1.45}
+.jsh ol{margin:0;padding:0;list-style:none;counter-reset:j;display:flex;flex-direction:column;gap:10px}
+.jsh li{counter-increment:j;position:relative;padding:12px 12px 12px 48px;background:#f3f6fd;border-radius:16px;font-size:14px;line-height:1.4}
+.jsh li:before{content:counter(j);position:absolute;left:12px;top:11px;width:26px;height:26px;border-radius:9px;background:#0b1f5c;color:#f4c542;font:800 16px/26px 'Barlow Condensed',sans-serif;text-align:center}
+.jlj{display:flex;gap:8px;margin-top:8px;flex-wrap:wrap}
+.jlj a{flex:1;min-width:120px;text-align:center;padding:10px;border-radius:12px;background:#000;color:#fff;font-weight:700;font-size:14px;text-decoration:none}
+.jcod{display:flex;gap:8px;margin-top:8px;align-items:center}
+.jcod code{flex:1;min-width:0;padding:10px;border-radius:10px;background:#fff;border:1px solid #dbe3f3;font:600 14px ui-monospace,Consolas,monospace;overflow-wrap:anywhere}
+.jcod button{padding:10px 14px;border-radius:10px;border:0;background:#1b52e0;color:#fff;font-weight:700;font-size:14px;cursor:pointer}
+.jbt{display:block;margin-top:14px;padding:14px;border-radius:14px;background:#f4c542;color:#0b1f5c;text-align:center;font:800 18px 'Barlow Condensed',sans-serif;text-transform:uppercase;text-decoration:none}
+.jlk{display:block;margin-top:10px;text-align:center;color:#1b52e0;font-weight:700;font-size:13px}
