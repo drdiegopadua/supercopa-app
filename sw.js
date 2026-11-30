@@ -1,4 +1,4 @@
-const CACHE_NAME = 'supercopa-afc-v81';
+const CACHE_NAME = 'supercopa-afc-v82';
 
 const urlsToCache = [
   './',
