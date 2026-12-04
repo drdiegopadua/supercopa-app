@@ -99,7 +99,8 @@ function abertura() {
   var sai = function () { d.classList.add('saindo'); setTimeout(function () { d.remove(); }, 650); };
   d.querySelector('button').onclick = sai; if (!forca) setTimeout(sai, 4800);
 }
-if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', abertura); else abertura();
+var depoisSplash = function () { (window.__spwFim || Promise.resolve()).then(abertura); };
+if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', depoisSplash); else depoisSplash();
 
 /* ---------- 4. torcidômetro (aparece quando há jogo ao vivo) ---------- */
 var TC = { jogo: null, casa: 0, visitante: 0, fila: { a: 0, b: 0 }, demo: Q.get('torcida') === 'demo' };
