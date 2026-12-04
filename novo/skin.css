@@ -633,3 +633,16 @@ body.tbj #tablePage{min-height:0!important;padding-bottom:10px!important}
 .jcod button{padding:10px 14px;border-radius:10px;border:0;background:#1b52e0;color:#fff;font-weight:700;font-size:14px;cursor:pointer}
 .jbt{display:block;margin-top:14px;padding:14px;border-radius:14px;background:#f4c542;color:#0b1f5c;text-align:center;font:800 18px 'Barlow Condensed',sans-serif;text-transform:uppercase;text-decoration:none}
 .jlk{display:block;margin-top:10px;text-align:center;color:#1b52e0;font-weight:700;font-size:13px}
+
+/* ===== mata-mata: linhas acendem em dourado conforme os times avançam ===== */
+.nbv.nx::before,.nbv.nx::after{display:none}
+.nbv.nx .lx{position:absolute;border:0 solid rgba(150,185,255,.55);transition:border-color .5s}
+.nbv.nx .lx.t{left:0;right:50%;top:41px;height:calc(50% - 41px);border-top-width:2px;border-right-width:2px}
+.nbv.nx .lx.b{left:0;right:50%;bottom:41px;height:calc(50% - 41px);border-bottom-width:2px;border-right-width:2px}
+.nbv.nx .lx.o{left:50%;right:0;top:50%;border-top-width:2px}
+.nbv.nx.big .lx.t{top:88px;height:calc(50% - 88px)}.nbv.nx.big .lx.b{bottom:88px;height:calc(50% - 88px)}
+.nbv.nx .lx.on{border-color:#f4c542;filter:drop-shadow(0 0 4px rgba(244,197,66,.85));animation:lxOn .7s var(--d,0s) both}
+@keyframes lxOn{0%{border-color:rgba(150,185,255,.55);filter:none;clip-path:inset(0 100% 0 0)}60%{filter:drop-shadow(0 0 10px #f4c542)}100%{clip-path:inset(0 0 0 0)}}
+.nbt.w{box-shadow:inset 3px 0 0 #f4c542}
+.nbcamp.on{border:2px solid #f4c542;background:linear-gradient(160deg,rgba(244,197,66,.28),rgba(244,197,66,.08));animation:campOn 1s 1.6s both}
+@keyframes campOn{0%{transform:scale(.9);opacity:0}60%{transform:scale(1.05);box-shadow:0 0 28px rgba(244,197,66,.7)}100%{transform:none;opacity:1;box-shadow:0 0 14px rgba(244,197,66,.35)}}

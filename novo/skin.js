@@ -519,14 +519,16 @@ function nbBracket(T,esc,shf){
   var j=J[id];if(!j)return '<div class="nbm ph '+(cls||'')+'"></div>';
   return '<div class="nbm '+(cls||'')+(j.status==='ao_vivo'?' live':'')+'"><div class="nbh"><span>'+tit+'</span><em>'+(j.status==='ao_vivo'?'AO VIVO':dtx(j))+'</em></div>'+team(j,0)+team(j,1)+'</div>'}
  var fin=J.FINAL,camp=T.campeao;
+ function ok(id){var j=J[id];return !!(j&&(j.status==='finalizado'||j.status==='wo'))}
+ function ln(a,b,big){return '<i class="lx t'+(ok(a)?' on':'')+'" style="--d:'+(big?'.9s':'.1s')+'"></i><i class="lx b'+(ok(b)?' on':'')+'" style="--d:'+(big?'1s':'.2s')+'"></i><i class="lx o'+(ok(a)||ok(b)?' on':'')+'" style="--d:'+(big?'1.3s':'.5s')+'"></i>'}
  var champ='<div class="nbc3"><div class="nbfin">'+box('FINAL','Grande final')+'</div>'
   +'<div class="nbcamp'+(camp?' on':'')+'"><small>Campeão</small>'+(camp?'<span>'+shf(camp)+'</span><b>'+esc(camp)+'</b>':'<b>A definir</b>')+'</div></div>';
  return '<div class="nbw"><div class="nbk">'
   +'<div class="nbq" style="grid-area:1/1">'+box('Q1','Quartas 1')+'</div><div class="nbq" style="grid-area:2/1">'+box('Q2','Quartas 2')+'</div>'
   +'<div class="nbq" style="grid-area:3/1">'+box('Q3','Quartas 3')+'</div><div class="nbq" style="grid-area:4/1">'+box('Q4','Quartas 4')+'</div>'
-  +'<div class="nbv" style="grid-area:1/2/3/3"></div><div class="nbv" style="grid-area:3/2/5/3"></div>'
+  +'<div class="nbv nx" style="grid-area:1/2/3/3">'+ln('Q1','Q2')+'</div><div class="nbv nx" style="grid-area:3/2/5/3">'+ln('Q3','Q4')+'</div>'
   +'<div class="nbs" style="grid-area:1/3/3/4">'+box('SF1','Semifinal 1')+'</div><div class="nbs" style="grid-area:3/3/5/4">'+box('SF2','Semifinal 2')+'</div>'
-  +'<div class="nbv big" style="grid-area:1/4/5/5"></div>'
+  +'<div class="nbv nx big" style="grid-area:1/4/5/5">'+ln('SF1','SF2',1)+'</div>'
   +'<div class="nbf" style="grid-area:1/5/5/6">'+champ+'</div>'
   +'</div><p class="nbh2">Deslize para o lado para ver a chave inteira</p></div>';
 }
