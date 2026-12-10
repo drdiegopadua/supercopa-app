@@ -147,7 +147,7 @@ setInterval(envia, 2000);
 setInterval(function () { if (!document.hidden) atualiza(); }, 5000);
 window.addEventListener('load', function () { setTimeout(atualiza, 1200); });
 
-/* ---------- 5. card Supercopa 2027 (pré-inscrição no site) ---------- */
+/* ---------- 5. card Supercopa 2027 · inscrições em breve ---------- */
 (function () {
   var st = document.createElement('style');
   st.textContent = '#c27{display:flex;align-items:center;gap:12px;margin-top:10px;padding:14px;border-radius:22px;background:linear-gradient(120deg,#f4c542,#ffd96a);color:#0b1f5c;text-decoration:none;box-shadow:0 8px 22px rgba(244,197,66,.35);animation:nUp .6s both}'
@@ -159,7 +159,7 @@ window.addEventListener('load', function () { setTimeout(atualiza, 1200); });
     var nb = document.querySelector('#nhome1 .nb'); if (++tenta > 60) clearInterval(iv);
     if (!nb || document.getElementById('c27')) { if (document.getElementById('c27')) clearInterval(iv); return; }
     var a = document.createElement('a'); a.id = 'c27'; a.href = 'https://www.supercopaafc.com.br/#2027'; a.target = '_blank'; a.rel = 'noopener';
-    a.innerHTML = '<i>27</i><span><small>Supercopa 2027 · 7ª edição</small><b>Pré-inscrição aberta</b></span><em>›</em>';
+    a.innerHTML = '<i>27</i><span><small>Supercopa 2027 · 7ª edição</small><b>Inscrições em breve</b></span><em>›</em>';
     nb.parentNode.insertBefore(a, nb.nextSibling); clearInterval(iv);
   }, 500);
 })();
